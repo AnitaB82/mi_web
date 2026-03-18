@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TravelDream</title>
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav>
+<h1>TravelDream</h1>
+<ul>
+<li><a href="#">Inicio</a></li>
+<li><a href="#">Destinos</a></li>
+<li><a href="#">Ofertas</a></li>
+<li><a href="#">Contacto</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h2>Explora el mundo</h2>
+<p>Encuentra tu próximo destino</p>
+
+<div class="search-box">
+<input type="text" id="buscador" placeholder="Buscar destino...">
+<button onclick="buscar()">Buscar</button>
+</div>
+
+</section>
+
+<section class="destinos">
+
+<h2>Destinos populares</h2>
+
+<div class="grid">
+
+<div class="card" data-city="paris">
+<img src="https://picsum.photos/400/300?paris">
+<div class="card-content">
+<h3>París</h3>
+<p>La ciudad del amor.</p>
+<div class="price">Desde 350€</div>
+<button onclick="reservar('París')">Reservar</button>
+</div>
+</div>
+
+<div class="card" data-city="tokio">
+<img src="https://picsum.photos/400/300?tokyo">
+<div class="card-content">
+<h3>Tokio</h3>
+<p>Tecnología y tradición.</p>
+<div class="price">Desde 780€</div>
+<button onclick="reservar('Tokio')">Reservar</button>
+</div>
+</div>
+
+<div class="card" data-city="new york">
+<img src="https://picsum.photos/400/300?newyork">
+<div class="card-content">
+<h3>New York</h3>
+<p>La ciudad que nunca duerme.</p>
+<div class="price">Desde 620€</div>
+<button onclick="reservar('New York')">Reservar</button>
+</div>
+</div>
+
+<div class="card" data-city="bali">
+<img src="https://picsum.photos/400/300?bali">
+<div class="card-content">
+<h3>Bali</h3>
+<p>Playas paradisíacas.</p>
+<div class="price">Desde 900€</div>
+<button onclick="reservar('Bali')">Reservar</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="newsletter">
+
+<h2>Recibe ofertas de viaje</h2>
+<p>Suscríbete a nuestra newsletter</p>
+
+<input type="email" id="email" placeholder="Tu email">
+<button onclick="suscribir()">Suscribirme</button>
+<p id="mensaje-suscripcion"></p>
+
+</section>
+
+<footer>
+<p>© 2026 TravelDream | Agencia de viajes</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
